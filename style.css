@@ -1,0 +1,238 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Sanchez', serif;
+    font-weight: 500;
+}
+
+.body {
+    background-color: RGB(176, 56, 186);
+
+}
+
+.container {
+    max-width: 750px;
+    margin: 0 auto;
+    padding: 60px 80px;
+    text-align: center;
+    z-index: 3;
+}
+
+.titles {
+    font-size: 30px;
+    margin-bottom: 35px;
+    text-transform: uppercase;
+    text-shadow: #fff 1px 1px 2px;
+}
+
+.container-inputs {
+    background-color: rgba(0, 0, 0, 0.4);
+    border-radius: 30px;
+    padding: 10px;
+    text-align: left;
+    margin-bottom: 50px;
+    cursor: pointer;
+    z-index: 4;
+    position: relative;
+}
+
+.subtitle {
+    text-transform: uppercase;
+    text-shadow: #fff 1px 1px 2px;
+    margin-bottom: 10px;
+    text-align: left;
+    margin-left: 40px;
+}
+
+.inputs {
+    margin-left: 40px;
+    margin-bottom: 20px;
+    border-radius: 50px;
+    width: 80%;
+    height: 40px;
+    border: 1px solid black;
+    background-color: RGB(176, 56, 190);
+    outline: none;
+    padding: 10px 30px;
+    font-size: 17px;
+}
+
+button {
+    background: #651b69;
+    background: linear-gradient(90deg, rgba(101, 27, 105, 1) 0%, rgba(176, 48, 176, 1) 0%, rgba(201, 189, 81, 1) 100%);
+    border: none;
+    width: 100px;
+    padding: 15px;
+    border-radius: 50px;
+    font-size: 15px;
+    font-weight: bold;
+    text-shadow: #fff 1px 1px 2px;
+    display: flex;
+    justify-content: center;
+    margin: 0 auto;
+    cursor: pointer;
+    transition: transform 0.3s ease-in-out;
+    margin-bottom: 15px;
+}
+
+button:hover {
+    transform: scale(1.1);
+}
+
+.agendamentos-list {
+    background-color: rgba(0, 0, 0, 0.4);
+    border-radius: 30px;
+    padding: 40px;
+    margin-top: 20px;
+    text-align: center;
+}
+
+.lista-agendamentos {
+    text-align: left;
+    font-size: 18px;
+}
+
+.item-agendado {
+    color: palevioletred;
+    text-align: left;
+    border-bottom: 1px solid #5b5b5b;
+    margin-top: 15px;
+}
+
+span {
+
+    color: palevioletred;
+    font-weight: 600;
+    font-size: 25px;
+
+
+}
+
+input::placeholder {
+    color: black;
+}
+
+.ativo {
+    background-color: rgba(0, 0, 0, 0.4);
+    padding: 50px;
+    border-radius: 30px;
+}
+
+p {
+    color: #fff;
+    font-size: 20px;
+    margin-bottom: 25px;
+}
+
+.mensagem {
+    background-color: #651b69;
+    position: absolute;
+    display: flex;
+    padding: 20px;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    border-radius: 30px;
+    margin: 0 auto;
+    text-align: center;
+    font-size: 15px;
+    color: #fff;
+    width: 30%;
+    z-index: 5;
+    visibility: hidden;
+
+}
+
+.filtro {
+    width: 100%;
+    height: 100%;
+    position: fixed;
+    top: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+    z-index: 4;
+    visibility: hidden;
+}
+
+.excluir-btn {
+    width: 20px;
+    height: 20px;
+    cursor: pointer;
+    float: right;
+    margin-top: -10%;
+    margin-right: 25px;
+}
+
+.excluir-btn:hover {
+    transform: scale(1.2);
+}
+
+.flatpickr-calendar {
+    background: #f3ccde;
+    color: black;
+    border-radius: 12px;
+    padding: 35px;
+    width: 30%;
+}
+
+.flatpickr-day {
+    color: black;
+}
+
+.flatpickr-day.today {
+    background: #651b69;
+    color: black;
+    border-radius: 50%;
+}
+
+.flatpickr-day.today:hover {
+    background: #7e57c2;
+    color: black;
+    border-radius: 50%;
+    border: 1px solid black;
+}
+
+.flatpickr-day:hover {
+    background: #b39ddb;
+    color: black;
+    border-radius: 50%;
+}
+
+.flatpickr-day.selected {
+    background: #651b55;
+    color: black;
+    border-radius: 50%;
+}
+
+.flatpickr-day.selected:hover {
+    background: #7e57c2;
+    color: black;
+    border-radius: 50%;
+    border: 1px solid black;
+}
+
+.flatpickr-time {
+    border-radius: 15px;
+    ;
+}
+
+.flatpickr-time:hover {
+    background: #b39ddb;
+}
+
+.flatpickr-time:focus {
+    background: #b39ddb;
+}
+
+.flatpickr-time input:hover {
+    background: #b39ddb;
+}
+
+.flatpickr-time input:focus {
+    background: #b39ddb;
+}
+
+svg {
+    position: absolute;
+    z-index: -1;
+}
